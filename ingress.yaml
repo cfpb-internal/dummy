@@ -16,6 +16,6 @@ spec:
             backend:
               service:
                 # Replace with the actual name of the service EG created for your Gateway
-                name: envoy-testing-my-gateway 
+                name: envoy-testing-my-gateway-55d8a8b0
                 port:
                   number: 80
